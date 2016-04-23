@@ -110,3 +110,33 @@ Filter interface
 For now, the current filter user interface will be kept, since it's current design is already very powerful. It supports full boolean composition, automatic suggestions, reordering and reparenting, and new filter types are easily added. So most effort will be put into the other features instead.
 
 That set, there are some usability issues that could be sorted out. For instance, it should be easier to undo after picking a value in a choice filter. Also, completion should be shorter or be hidden in a contextual pop-up in order not to occupy too much screen real estate.
+
+Tasks
+-----
+
+1. Update the Python aggregator to conform the new ElasticSearch mapping.
+
+    - Phrase indexing will be added as part of the update.
+
+2. Remove all instances of crossfilter.js. It's no longer needed for anything in the new design.
+
+3. Update the search functions in the client code to conform the new mapping and handle tables instead of data records.
+
+4. Create a new `Plot` component with all the stated requirements. This will be a hard one.
+
+5. Add a hook on the search function to add and remove unpinned plots automatically from search results.
+
+6. Implement the *Customize plot* window.
+
+7. Implement the *View publications* window.
+
+8. Implement the *Download data* button, updated for the new table schema.
+
+9. Implement global versions of *View publications* and *Download data*.
+
+10. Add the aggregation panel from the mockup.
+
+Pending issues
+--------------
+
+* What is cmenergies? A value? A range? How should it be indexed?
