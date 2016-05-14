@@ -135,8 +135,3 @@ Tasks
 9. Implement global versions of *View publications* and *Download data*.
 
 10. Add the aggregation panel from the mockup.
-
-Pending issues
---------------
-
-* What is cmenergies? A value? A range? How should it be indexed?
